@@ -382,7 +382,10 @@ mod tests {
             .world_mut()
             .spawn((
                 GlobalTransform::default(),
-                DirectionalLight { shadow_maps_enabled: true, ..Default::default() },
+                DirectionalLight {
+                    shadow_maps_enabled: true,
+                    ..Default::default()
+                },
                 CascadeShadowConfigBuilder::default().build(),
                 Cascades::default(),
                 RenderLayers::layer(1),
